@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Prithvi Raj, and I am a first-year Computer Science undergraduate at VIT Chennai, specializing in Artificial Intelligence and Machine Learning. I am learning how to code :3. </p>
+<p align="left">My name is Prithvi Raj, and I am a second-year Computer Science undergraduate at VIT Chennai, specializing in Artificial Intelligence and Machine Learning. I am learning how to code :3. </p>
 
 ###
 
